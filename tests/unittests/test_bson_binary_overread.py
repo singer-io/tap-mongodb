@@ -28,7 +28,7 @@ def unterminated_regex_document():
 class TestBsonOverRead(unittest.TestCase):
 
     def test_pymongo_contains_the_fixes(self):
-        self.assertGreaterEqual(pymongo.version_tuple[:3], (4, 18, 3))
+        self.assertGreaterEqual(pymongo.version_tuple[:3], (4, 20, 2))
 
     def test_overlong_binary_length_is_rejected(self):
         with self.assertRaises(InvalidBSON):
