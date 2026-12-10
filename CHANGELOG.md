@@ -1,5 +1,8 @@
 # Changelog
 
+## 3.4.0
+  * Update pymongo to 4.20.2 to fix out-of-bounds reads when decoding BSON Binary, Regex and array values, and to pick up later CVE fixes (OCSP stapling, error message sanitization, credential validation). The minimum supported MongoDB server version is now 4.4 and the minimum Python version is now 3.11 [#136](https://github.com/singer-io/tap-mongodb/pull/136)
+
 ## 3.3.0
   * Handle Non-finite values (NaN, Infinity) [#129](https://github.com/singer-io/tap-mongodb/pull/129)
 
